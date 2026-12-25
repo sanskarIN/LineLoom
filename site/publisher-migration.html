@@ -50,8 +50,14 @@
       <p>Use these commands after downloading and verifying the published package. A VSIX must be installed <strong>inside VS Code</strong>, not with the separate Visual Studio VSIX Installer.</p>
     </section>
     <section class="doc-block" id="rollback">
-      <h2>Prefer to remain on the old publisher?</h2>
-      <p>Keep <code>SanskarCodes.lineloom</code>. For the latest independently verified stable build, use <a href="https://github.com/sanskarIN/LineLoom/releases/tag/v1.3.0">GitHub v1.3.0 stable</a>. The new namespace is optional while this preview is being validated. For maintainer publishing instructions, see the <a href="https://github.com/sanskarIN/LineLoom/blob/main/docs/publisher-migration.md">full migration checklist</a>.</p>
+      <h2>Stay on stable or roll back a preview</h2>
+      <p>If you have not installed the preview, keep using <code>SanskarCodes.lineloom</code>. No migration is required to stay on that publisher.</p>
+      <ol>
+        <li>If you tried the preview, switch to the same VS Code profile you used to test it. Uninstall <code>Sanskar.lineloom</code> from Extensions and reload. Check any other profiles where you installed it separately; removing it in one profile does not verify the others.</li>
+        <li>Reinstall the legacy <code>SanskarCodes.lineloom</code> from the Marketplace, or install the exact <a href="https://github.com/sanskarIN/LineLoom/releases/download/v1.3.0/LineLoom-1.3.0.vsix">stable v1.3.0 VSIX</a> after checking it against the <a href="https://github.com/sanskarIN/LineLoom/releases/download/v1.3.0/LineLoom-1.3.0.sha256">published SHA-256 checksum</a>.</li>
+        <li>Confirm the preview is gone and the legacy extension is enabled in that profile. Review your backed-up model settings and privacy exclusions; do not assume a remote endpoint approval carried over. Try a completion in a trusted scratch folder before returning to a real project.</li>
+      </ol>
+      <p>See <a href="https://code.visualstudio.com/docs/configure/profiles">VS Code profile help</a> or the <a href="https://github.com/sanskarIN/LineLoom/blob/main/docs/publisher-migration.md">maintainer migration checklist</a>.</p>
     </section>
   </main>
   <footer class="footer"><div class="shell footer-bottom"><span>© 2026 LineLoom contributors · MIT License</span><a href="./install.html">Installation guide</a></div></footer>
